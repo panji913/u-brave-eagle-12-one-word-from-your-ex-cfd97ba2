@@ -13,10 +13,10 @@ Nine characters. Funny because it stings, honest because she kept the receipts â
 ## Run it
 
 ```sh
-node entry.mjs
+node main.ts
 ```
 
-It prints the word from `word.txt`, then its character count. Open `index.html` in a browser to see it big.
+It prints the word from `word.txt`, then its character count (`entry.mjs` does the same in plain JavaScript). Open `index.html` in a browser to see it big.
 
 ---
 
